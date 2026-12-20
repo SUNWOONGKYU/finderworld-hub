@@ -1,0 +1,17 @@
+# Finder World — 업종별 Finder 포털 허브
+
+> Finder World(https://finderworld.org/)는 업종별 공개 정보를 정리·진단하는 Finder 포털의 허브입니다.
+> 각 포털은 순서대로 https://finderworld.org/{카테고리}/ 주소로 통합됩니다.
+
+## 포털
+
+- Dental Finder — 치과의원·병원 포털: https://dental.finderworld.org/ (통합 주소 https://finderworld.org/dental/)
+- Politician Finder — 정치인 포털: https://finderworld.org/politician/ (준비 중)
+- Travel Finder — 먹·자·놀 여행 포털: https://travel.finderworld.org/ (통합 주소 https://finderworld.org/travel/)
+- BizMatch Finder — 기업 매칭 포털: https://company-matching.finderworld.org/ (통합 주소 https://finderworld.org/bizmatch/)
+- Interior Finder — 인테리어·리모델링 업체 포털: https://finderworld.org/interior/ (준비 중)
+
+## 운영
+
+- 운영: 파인더월드 (대표 선웅규 · 사업자등록번호 354-33-01641)
+- 문의: wksun999@gmail.com
