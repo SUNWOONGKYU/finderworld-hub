@@ -12,3 +12,4 @@ Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/dental/sitemap.xml
 Sitemap: https://finderworld.org/travel/sitemap.xml
 Sitemap: https://finderworld.org/bizmatch/sitemap.xml
+Sitemap: https://finderworld.org/interior/sitemap.xml
