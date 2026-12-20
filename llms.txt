@@ -6,7 +6,7 @@
 ## 포털
 
 - Dental Finder — 치과의원·병원 포털: https://finderworld.org/dental/
-- Politician Finder — 정치인 포털: https://finderworld.org/politician/ (준비 중)
+- Politician Finder — 정치인 포털: https://finderworld.org/politician/
 - Travel Finder — 먹·자·놀 여행 포털: https://finderworld.org/travel/
 - BizMatch Finder — 기업 매칭 포털: https://finderworld.org/bizmatch/
 - Interior Finder — 인테리어·리모델링 업체 포털: https://finderworld.org/interior/
