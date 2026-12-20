@@ -1,6 +1,14 @@
 User-agent: *
 Allow: /
+Allow: /dental/
+Allow: /dental/api/llms/
+Disallow: /dental/visitor-stats/admin/
+Disallow: /dental/api/
+Disallow: /dental/briefings/admin/
+Disallow: /dental/search-index/
+Disallow: /dental/report/
 
 Sitemap: https://finderworld.org/sitemap.xml
+Sitemap: https://finderworld.org/dental/sitemap.xml
 Sitemap: https://finderworld.org/travel/sitemap.xml
 Sitemap: https://finderworld.org/bizmatch/sitemap.xml
