@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/travel/sitemap.xml
+Sitemap: https://finderworld.org/bizmatch/sitemap.xml
