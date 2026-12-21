@@ -14,3 +14,4 @@ Sitemap: https://finderworld.org/travel/sitemap.xml
 Sitemap: https://finderworld.org/bizmatch/sitemap.xml
 Sitemap: https://finderworld.org/interior/sitemap.xml
 Sitemap: https://finderworld.org/politician/sitemap.xml
+Sitemap: https://finderworld.org/edu/sitemap.xml
