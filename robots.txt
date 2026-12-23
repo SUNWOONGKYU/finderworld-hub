@@ -8,6 +8,7 @@ Disallow: /dental/briefings/admin/
 Disallow: /dental/search-index/
 Disallow: /dental/report/
 Disallow: /dental/correct/
+Disallow: /dental/correct
 
 Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/dental/sitemap.xml
