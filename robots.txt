@@ -13,6 +13,15 @@ Disallow: /travel/correction/
 Disallow: /travel/correction
 Disallow: /interior/correction/
 Disallow: /interior/correction
+Disallow: /interior/api/
+Disallow: /interior/report/
+Disallow: /bizmatch/api/
+Disallow: /bizmatch/correction.html
+Disallow: /politician/correction
+Disallow: /edu/correction/
+Disallow: /edu/correction
+Disallow: /edu/correct/
+Disallow: /edu/correct
 
 Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/dental/sitemap.xml
