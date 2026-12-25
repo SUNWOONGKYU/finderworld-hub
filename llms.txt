@@ -12,6 +12,7 @@
 - Interior Finder — 인테리어·리모델링 업체 포털: https://finderworld.org/interior/
 - Edu Finder — 보습·입시 학원 포털: https://finderworld.org/edu/
 - Medical Aesthetics Finder — 미용의료 파인더(피부과·성형외과) 포털: https://finderworld.org/medical-aesthetics/
+- Global Study Finder — 유학기관 포털: https://finderworld.org/global-study/
 
 ## 운영
 

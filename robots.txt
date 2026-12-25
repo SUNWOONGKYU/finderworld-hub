@@ -31,3 +31,4 @@ Sitemap: https://finderworld.org/interior/sitemap.xml
 Sitemap: https://finderworld.org/politician/sitemap.xml
 Sitemap: https://finderworld.org/edu/sitemap.xml
 Sitemap: https://finderworld.org/kbeauty/sitemap.xml
+Sitemap: https://finderworld.org/global-study/sitemap.xml
