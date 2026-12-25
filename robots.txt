@@ -22,6 +22,9 @@ Disallow: /edu/correction/
 Disallow: /edu/correction
 Disallow: /edu/correct/
 Disallow: /edu/correct
+Disallow: /medspa-esthetic/correction/
+Disallow: /medspa-esthetic/correction
+Disallow: /medspa-esthetic/api/
 
 Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/dental/sitemap.xml
@@ -30,6 +33,7 @@ Sitemap: https://finderworld.org/bizmatch/sitemap.xml
 Sitemap: https://finderworld.org/interior/sitemap.xml
 Sitemap: https://finderworld.org/politician/sitemap.xml
 Sitemap: https://finderworld.org/edu/sitemap.xml
+Sitemap: https://finderworld.org/medspa-esthetic/sitemap.xml
 Sitemap: https://finderworld.org/kbeauty/sitemap.xml
 Sitemap: https://finderworld.org/medical-aesthetics/sitemap.xml
 Sitemap: https://finderworld.org/global-study/sitemap.xml
