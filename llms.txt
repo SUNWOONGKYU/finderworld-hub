@@ -13,7 +13,7 @@
 - Edu Finder — 보습·입시 학원 포털: https://finderworld.org/edu/
 - Medspa & Esthetic Finder — 메드스파·에스테틱 포털: https://finderworld.org/medspa-esthetic/
 - K-Beauty Finder — K-뷰티 상품 포털: https://finderworld.org/kbeauty/
-- Global Study Finder — 국제 유학 포털: https://finderworld.org/global-study/
+- Global Study Finder — 유학기관 포털: https://finderworld.org/global-study/
 
 ## 운영
 
