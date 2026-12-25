@@ -12,7 +12,7 @@
 - Interior Finder — 인테리어·리모델링 업체 포털: https://finderworld.org/interior/
 - Edu Finder — 보습·입시 학원 포털: https://finderworld.org/edu/
 - Medspa & Esthetic Finder — US Medspa & Esthetic Shop Portal: https://finderworld.org/medspa-esthetic/
-- K-Beauty Finder — Korean Beauty Product Portal: https://finderworld.org/kbeauty/
+- K-Beauty Finder — K-뷰티 상품 포털: https://finderworld.org/kbeauty/
 - Global Study Finder — Study Abroad Institution Portal: https://finderworld.org/global-study/
 
 ## 운영
