@@ -69,6 +69,8 @@ Disallow: /public-institution/contact/
 Disallow: /public-institution/contact
 Disallow: /senior-care/removal/
 Disallow: /senior-care/removal
+Disallow: /senior-care/general/
+Disallow: /senior-care/general
 Disallow: /senior-care/contact/
 Disallow: /senior-care/contact
 Disallow: /kbeauty/removal/
