@@ -30,6 +30,11 @@ Disallow: /public-institution/login/
 Disallow: /public-institution/correction/
 Disallow: /public-institution/improve/
 Disallow: /public-institution/api/
+Disallow: /senior-care/join/
+Disallow: /senior-care/login/
+Disallow: /senior-care/correction/
+Disallow: /senior-care/improve/
+Disallow: /senior-care/api/
 
 Sitemap: https://finderworld.org/sitemap.xml
 Sitemap: https://finderworld.org/dental/sitemap.xml
@@ -43,3 +48,4 @@ Sitemap: https://finderworld.org/kbeauty/sitemap.xml
 Sitemap: https://finderworld.org/medical-aesthetics/sitemap.xml
 Sitemap: https://finderworld.org/global-study/sitemap.xml
 Sitemap: https://finderworld.org/public-institution/sitemap.xml
+Sitemap: https://finderworld.org/senior-care/sitemap.xml
