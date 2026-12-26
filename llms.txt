@@ -12,9 +12,21 @@
 - Interior Finder — 인테리어·리모델링 업체 포털: https://finderworld.org/interior/
 - Edu Finder — 보습·입시 학원 포털: https://finderworld.org/edu/
 - Medspa & Esthetic Finder — US Medspa & Esthetic Shop Portal: https://finderworld.org/medspa-esthetic/
+- Public Institution Finder — 공공기관 포털: https://finderworld.org/public-institution/
 - K-Beauty Finder — Korean Beauty Products, Materials, Devices and Ingredients Portal: https://finderworld.org/kbeauty/
 - Medical Aesthetics Finder — 피부과·성형외과 병원 포털: https://finderworld.org/medical-aesthetics/
 - Global Study Finder — Study Abroad Institution Portal: https://finderworld.org/global-study/
+- Senior Care Finder — 요양원·요양병원 포털: https://finderworld.org/senior-care/
+
+## 포털별 llms.txt
+
+- Dental Finder: https://finderworld.org/dental/llms.txt
+- Politician Finder: https://finderworld.org/politician/llms.txt
+- Travel Finder: https://finderworld.org/travel/llms.txt
+- BizMatch Finder: https://finderworld.org/bizmatch/llms.txt
+- Interior Finder: https://finderworld.org/interior/llms.txt
+- Medspa & Esthetic Finder: https://finderworld.org/medspa-esthetic/llms.txt
+- K-Beauty Finder: https://finderworld.org/kbeauty/llms.txt
 
 ## 운영
 
