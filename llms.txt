@@ -1,4 +1,4 @@
-# Finder World — 업종별 Finder 포털 허브
+# Finder World — 업종별 포털 허브
 
 > Finder World(https://finderworld.org/)는 업종별 공개 정보를 정리·진단하는 Finder 포털의 허브입니다.
 > 각 포털은 순서대로 https://finderworld.org/{카테고리}/ 주소로 통합됩니다.
