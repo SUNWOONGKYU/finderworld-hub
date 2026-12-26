@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://finderworld.org/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e6b5f'/%3E%3Cpath d='M16 7c-2.6 0-3.5 1.1-5.3 1.1-2.2 0-3.8 2-3.8 5 0 4.7 1.9 7.6 3.1 10.3.6 1.4 1.1 2.4 2.2 2.4 1.3 0 1.5-1.6 1.8-3.5.3-1.7.7-2.8 2-2.8s1.7 1.1 2 2.8c.3 1.9.5 3.5 1.8 3.5 1.1 0 1.6-1 2.2-2.4 1.2-2.7 3.1-5.6 3.1-10.3 0-3-1.6-5-3.8-5-1.8 0-2.7-1.1-5.3-1.1z' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/assets/anthe-org-logo-512.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://finderworld.org/#website","name":"Finder World","url":"https://finderworld.org/","inLanguage":"ko-KR","description":"업종별 공개 정보를 정리·진단하는 Finder 포털의 허브","publisher":{"@id":"https://finderworld.org/#org"}},
@@ -60,10 +60,12 @@
   a{color:var(--brand);text-decoration:none}
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
   header.site-head{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
-  .head-in{display:flex;align-items:center;gap:10px;height:64px}
-  .logo-mark{width:30px;height:30px;color:var(--brand);flex:none}
+  .head-in{display:flex;align-items:center;gap:10px;min-height:64px;padding-top:5px;padding-bottom:5px}
+  .brand{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+  .anthe-tag{display:flex;align-items:center;gap:6px;height:22px;line-height:1;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:var(--brand)}
+  .anthe-badge{height:22px;width:auto;display:block;flex:0 0 auto}
   .brand-txt{display:flex;flex-direction:column;line-height:1.1}
-  .brand-txt strong{font-size:17px;letter-spacing:-.02em}
+  .brand-txt strong{margin-top:2px;font-size:17px;letter-spacing:-.02em}
   .brand-txt em{font-style:normal;font-size:10.5px;letter-spacing:.04em;color:var(--muted);margin-top:2px}
   .head-nav{margin-left:auto;font-size:13.5px;font-weight:600;color:var(--ink-2)}
   .hero{padding:56px 0 34px;text-align:left}
@@ -86,7 +88,7 @@
   footer.site-foot{margin-top:8px;padding:30px 0 34px;background:#101e1b;color:#c7d2ce}
   footer.site-foot a{color:#c7d2ce}
   .foot-brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:16px;margin-bottom:10px}
-  .foot-brand .logo-mark{color:#7fc4b4;width:24px;height:24px}
+  .foot-brand .anthe-badge{height:22px;width:auto;display:block}
   footer p{margin:0 0 4px;font-size:12.5px;color:#8b9b95}
   footer p b{color:#c7d2ce}
   @media (max-width:720px){
@@ -101,7 +103,7 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="/" aria-label="Finder World 홈">
-      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4.6c-3.1 0-4.2 1.4-6.4 1.4-2.6 0-4.6 2.4-4.6 6.1 0 5.6 2.3 9.1 3.7 12.4.7 1.7 1.3 2.9 2.6 2.9 1.6 0 1.8-1.9 2.2-4.2.4-2.1.8-3.4 2.5-3.4s2.1 1.3 2.5 3.4c.4 2.3.6 4.2 2.2 4.2 1.3 0 1.9-1.2 2.6-2.9 1.4-3.3 3.7-6.8 3.7-12.4 0-3.7-2-6.1-4.6-6.1-2.2 0-3.3-1.4-6.4-1.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+      <span class="anthe-tag"><img class="anthe-badge" src="/assets/anthe-badge-66h.png" alt="ÁNTHĒ" width="131" height="66"><span>AI용 정보의 꽃밭</span></span>
       <span class="brand-txt"><strong>Finder World</strong><em>업종별 Finder 포털</em></span>
     </a>
     <span class="head-nav">포털 12</span>
@@ -209,7 +211,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-brand">
-      <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4.6c-3.1 0-4.2 1.4-6.4 1.4-2.6 0-4.6 2.4-4.6 6.1 0 5.6 2.3 9.1 3.7 12.4.7 1.7 1.3 2.9 2.6 2.9 1.6 0 1.8-1.9 2.2-4.2.4-2.1.8-3.4 2.5-3.4s2.1 1.3 2.5 3.4c.4 2.3.6 4.2 2.2 4.2 1.3 0 1.9-1.2 2.6-2.9 1.4-3.3 3.7-6.8 3.7-12.4 0-3.7-2-6.1-4.6-6.1-2.2 0-3.3-1.4-6.4-1.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+      <img class="anthe-badge" src="/assets/anthe-badge-66h.png" alt="ÁNTHĒ" width="131" height="66">
       <span>Finder World</span>
     </div>
     <p><b>운영: 파인더월드</b> · 대표: 선웅규 · 사업자등록번호 354-33-01641</p>
