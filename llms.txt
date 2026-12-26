@@ -16,6 +16,7 @@
 - K-Beauty Finder — Korean Beauty Products, Materials, Devices and Ingredients Portal: https://finderworld.org/kbeauty/
 - Medical Aesthetics Finder — 피부과·성형외과 병원 포털: https://finderworld.org/medical-aesthetics/
 - Global Study Finder — Study Abroad Institution Portal: https://finderworld.org/global-study/
+- Pet Care Finder — 반려동물병원 및 위탁소 포털: https://finderworld.org/pet-care/
 - Senior Care Finder — 요양원·요양병원 포털: https://finderworld.org/senior-care/
 
 ## 포털별 llms.txt

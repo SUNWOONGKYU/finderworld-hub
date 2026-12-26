@@ -35,6 +35,12 @@ Disallow: /senior-care/login/
 Disallow: /senior-care/correction/
 Disallow: /senior-care/improve/
 Disallow: /senior-care/api/
+Disallow: /pet-care/join/
+Disallow: /pet-care/login/
+Disallow: /pet-care/correction/
+Disallow: /pet-care/removal/
+Disallow: /pet-care/improve/
+Disallow: /pet-care/general/
 
 # 2026-12-26 문의 페이지(정정·노출 중단·개선·일반) 색인 차단 — 전 포털 푸터 문의 4종
 Disallow: /travel/removal/
@@ -105,3 +111,4 @@ Sitemap: https://finderworld.org/medical-aesthetics/sitemap.xml
 Sitemap: https://finderworld.org/global-study/sitemap.xml
 Sitemap: https://finderworld.org/public-institution/sitemap.xml
 Sitemap: https://finderworld.org/senior-care/sitemap.xml
+Sitemap: https://finderworld.org/pet-care/sitemap.xml
