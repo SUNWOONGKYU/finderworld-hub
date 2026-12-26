@@ -47,8 +47,8 @@ Disallow: /interior/contact/
 Disallow: /interior/contact
 Disallow: /politician/removal
 Disallow: /politician/removal/
-Disallow: /politician/contact
-Disallow: /politician/contact/
+Disallow: /politician/general
+Disallow: /politician/general/
 Disallow: /edu/removal/
 Disallow: /edu/removal
 Disallow: /edu/contact/
